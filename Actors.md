@@ -1,0 +1,1 @@
+This module is the modulel containing all the actor class declarations in Python Doom, all of which are forked from one: GameActor. Unfortunately the latter is currently the only actor class present in this module, but we plan to extend it.
