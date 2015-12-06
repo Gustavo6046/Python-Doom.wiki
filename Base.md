@@ -1,0 +1,1 @@
+The Base module is the foot codebase which is imported by all other modules in the Python Doom source. This is the code that defines fundamental classes and makes the initialization in all other modules.
