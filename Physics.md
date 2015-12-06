@@ -1,0 +1,1 @@
+The Physics module is a placeholder module in Python Doom that is a base for future coding in the Doom Python physical aspects.
